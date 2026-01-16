@@ -9,6 +9,12 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+
+// Square Chaser 
+// Programmer: Sydney Valliere
+// Course: ICS3U
+// Assignment: Square Chaser Game
+
 namespace Square_Chaser
 {
     public partial class Form1 : Form
@@ -45,7 +51,17 @@ namespace Square_Chaser
 
         private void gameTimer_Tick(object sender, EventArgs e)
         {
-            
+            //player 1 movement
+            if (wDown) player1.Y -= p1Speed;
+            if (sDown) player1.Y += p1Speed;
+            if (aDown) player1.X -= p1Speed;
+            if (dDown) player1.X += p1Speed;
+
+            //player 2 movement
+            if (upDown) player2.Y -= p2Speed;
+            if (downDown) player2.Y += p2Speed;
+            if (leftDown) player2.X -= p2Speed;
+            if (rightDown) player2.X += p2Speed;
 
         }
 
